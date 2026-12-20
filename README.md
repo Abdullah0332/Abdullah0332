@@ -1,8 +1,16 @@
-# Muhammad Abdullah Khan
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Muhammad Abdullah Khan. Software engineer in Berlin. TypeScript and Python. M.Sc. Data Science at BHT Berlin.">
+</p>
 
-Software engineer in Berlin. I build web applications with TypeScript and Python, and I am studying for an M.Sc. in Data Science at BHT Berlin.
+<p align="center">
+  <a href="https://codewithabdullah.vercel.app/">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/abdullah0332/">LinkedIn</a> ·
+  <a href="mailto:abdullah.khan10032@gmail.com">Email</a>
+</p>
 
-[Portfolio](https://codewithabdullah.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/abdullah0332/) · [Email](mailto:abdullah.khan10032@gmail.com)
+I build web applications with TypeScript and Python, and I am studying for an M.Sc. in Data Science at BHT Berlin.
+
+<p align="center"><img src="assets/ticker.svg" width="100%" alt="Tools: TypeScript, Python, React, Next.js, Node.js, FastAPI, PostgreSQL, Redis, AWS, Docker, pandas, scikit-learn, MLflow, Kafka, Terraform, GitHub Actions, SQL, Laravel, MCP, pytest"></p>
 
 ## Data science and machine learning
 
@@ -18,6 +26,8 @@ Each repository has tests, a CI workflow and a README that separates measured re
 | [berlin-transit-network-graph](https://github.com/Abdullah0332/berlin-transit-network-graph) | The Berlin and Brandenburg transit network as a graph, built from the VBB timetable feed, with centrality and travel-time analysis. |
 | [ab-test-toolkit](https://github.com/Abdullah0332/ab-test-toolkit) | Sample-size planning, significance tests and a simulation of what peeking at an A/B test costs. |
 
+<img src="assets/divider.svg" width="100%" alt="">
+
 ## Data and ML engineering
 
 | Project | What it does |
@@ -30,9 +40,4 @@ Each repository has tests, a CI workflow and a README that separates measured re
 | [redis-job-queue-ts](https://github.com/Abdullah0332/redis-job-queue-ts) | Job queue on Redis in TypeScript, with retries, delayed jobs and atomic Lua scripts. |
 | [fastapi-aws-terraform-template](https://github.com/Abdullah0332/fastapi-aws-terraform-template) | FastAPI service with Terraform for AWS ECS and a GitHub Actions deploy that uses OIDC, with no stored keys. |
 
-## Tools I work with
-
-- Languages: TypeScript, JavaScript, Python, SQL
-- Web: React, Next.js, Node.js, FastAPI, Laravel
-- Data: pandas, scikit-learn, MLflow, Kafka, PostgreSQL, Redis
-- Infrastructure: AWS, Docker, Terraform, GitHub Actions
+<img src="assets/divider.svg" width="100%" alt="">
